@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aadhaar Fraud Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="wrapper">
+    <div class="card">
+      <h1>🔍 Aadhaar Fraud Detection</h1>
+      <p class="subtitle">Upload your Aadhaar card image and check its authenticity using AI + OCR</p>
+      
+      <form id="uploadForm">
+        <label for="fileInput" class="file-label">📂 Choose Aadhaar Image</label>
+        <input type="file" id="fileInput" accept="image/*" hidden required>
+        
+        <div id="preview"></div>
+        
+        <button type="submit" class="btn">Check Aadhaar</button>
+      </form>
+
+      <div id="result" class="result-box"></div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
